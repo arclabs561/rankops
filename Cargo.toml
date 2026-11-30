@@ -33,7 +33,7 @@ pare = { version = "0.2.0", optional = true }
 # Only for the `composed_retrieval` example: a BM25 index and an ANN index to
 # produce the ranked lists that rankops fuses.
 lexir = { version = "0.5", optional = true, default-features = false }
-vicinity = { version = "0.12", optional = true }
+vicinity = { version = "0.13", optional = true }
 
 [features]
 default = ["rerank"]
